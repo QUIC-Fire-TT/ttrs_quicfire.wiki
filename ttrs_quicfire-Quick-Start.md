@@ -32,9 +32,13 @@ This section of the quickstart guide will walk you through setting up a new proj
 Your current directory structure should look as follows.
 
 ```console
-(fastfuels) system:your_dir user$ ls -l
-drwxr-xr-x   1 user  group  0 Jan 01 00:00 Shapefiles
--rw-r--r--   1 user  group  0 Jan 01 00:00 main.py
+(fastfuels) system:your_dir user$ find .
+./Shapefiles
+./Shapefiles/burn_plot.shp
+./Shapefiles/roads.shp
+./Shapefiles/streams.shp
+./Shapefiles/wetlands.shp
+./main.py
 ```
 
 ## Writing Your First Script
