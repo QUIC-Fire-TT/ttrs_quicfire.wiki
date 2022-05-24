@@ -1,17 +1,60 @@
-After installation, you might be eager to get started with the library. This guide will give you a quick overview of how to get started.
+After installation, you might be eager to get started with the library. 
+This guide will give you a quick overview of how to get started. This guide assumes
+you have followed the [installation](https://github.com/QUIC-Fire-TT/ttrs_quicfire/wiki/Installation) 
+instructions and are in the fastfuels conda enviornment.
 
-<TODO Explain Shape Files and where to put them>
+## Creating a New Project <FIXME probably needs correcting for other files needed>
+
+This section of the quickstart guide will walk you through setting up a new project using ttrs_quicfire.
+
+1. Create your project directory and change directories into it.
+```console
+(fastfuels) system:your_dir user$ mkdir [dir_name]
+(fastfuels) system:your_dir user$ cd [dir_name]
+```
+
+2. Next, create a new directory called ```Shapefiles```. This directory will hold the shapefiles for the burn plot.
+```console
+(fastfuels) system:your_dir user$ mkdir Shapefiles
+```
+
+3. Next, populate your ```Shapefiles``` directory with your shape files. By default these files are named the following:
+    * ```burn_plot.shp```
+    * ```roads.shp```
+    * ```streams.shp```
+    * ```wetlands.shp```
+    > **NOTE:** Only ```burn_plot.shp``` is required. The model is modified based on which ones are provided and how functions
+    are called. This allows for the easy customization of the model inputs.
+
+4. Next, create your main python script called ```main.py``` or something similar. This will be explained in the next
+[section](https://github.com/QUIC-Fire-TT/ttrs_quicfire/wiki/ttrs_quicfire-Quick-Start#Writing-Your-First-Script).
+
+Your current directory structure should look as follows.
+
+```console
+(fastfuels) system:your_dir user$ ls -l
+drwxr-xr-x   1 user  group  0 Jan 01 00:00 Shapefiles
+-rw-r--r--   1 user  group  0 Jan 01 00:00 main.py
+```
 
 ## Writing Your First Script
 
 ### Prerequisites
 
-This quickstart guide assumes you know the basics of python. The python tutorials can be found [here](https://docs.python.org/3/tutorial/).
+This quickstart guide assumes you know the basics of python. 
+The python tutorials can be found [here](https://docs.python.org/3/tutorial/).
 
-This guide will give a quick overview of how to get started and build inputs for a quicfire model run. There will be examples given but likely the scope of your inputs will exceed these examples. Please reference the quicfire API <TODO Make a link to the API wiki page> for all of the library functions.
+This guide will give a quick overview of how to get started and build inputs for a quicfire model run. 
+There will be examples given but likely the scope of your inputs will exceed these examples. 
+Please reference the quicfire API <TODO Make a link to the API wiki page> for all of the library functions.
 
 ### The Basics
-The main two structures ttrs_quicfire relies on are the Domain Class and QF_Fuel_Arrays. <TODO link to class> The Domain class is built from the initial shape file input and is used for the building of other shape files like the ignition pattern. The QF_Fuel_Arrays are built off the shape files and allow the modification of the fuels based on things like roads, streams, and different terrain types such as wetlands. The example below shows a short script that builds a quicfire run: <TODO make this much more in depth with other examples and then the final example>
+The main two structures ttrs_quicfire relies on are the Domain Class and QF_Fuel_Arrays. <TODO link to class> 
+The Domain class is built from the initial shape file input and is used for the building 
+of other shape files like the ignition pattern. The QF_Fuel_Arrays are built off the shape 
+files and allow the modification of the fuels based on things like roads, streams, and 
+different terrain types such as wetlands. The example below shows a short script that builds 
+a quicfire run: <TODO make this much more in depth with other examples and then the final example>
 
 ### Example
 ```python
