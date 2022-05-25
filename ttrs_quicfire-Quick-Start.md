@@ -50,10 +50,11 @@ The python tutorials can be found [here](https://docs.python.org/3/tutorial/).
 
 This guide will give a quick overview of how to get started and build inputs for a quicfire model run. 
 There will be examples given but likely the scope of your inputs will exceed these examples. 
-Please reference the quicfire API <TODO Make a link to the API wiki page> for all of the library functions.
+Please reference the [quicfire API](https://github.com/QUIC-Fire-TT/ttrs_quicfire/wiki/API-Reference) for all of the library functions.
 
 ### The Basics
-The main two structures ttrs_quicfire relies on are the Domain Class and QF_Fuel_Arrays. <TODO link to class> 
+The main two structures ttrs_quicfire relies on are the [Domain_Params](https://github.com/QUIC-Fire-TT/ttrs_quicfire/wiki/quicfire) 
+Class and [QF_Fuel_Arrays](https://github.com/QUIC-Fire-TT/ttrs_quicfire/wiki/quicfire).
 The Domain class is built from the initial shape file input and is used for the building 
 of other shape files like the ignition pattern. The QF_Fuel_Arrays are built off the shape 
 files and allow the modification of the fuels based on things like roads, streams, and 
