@@ -213,6 +213,8 @@ The ```WindShifts``` class contains information on the wind speed and directions
 
 The WindShifts initialization function.
 
+<hr>
+
 ### build_wind_field
 ```build_wind_field(self, num_values, dirs, speeds)```
 
