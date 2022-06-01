@@ -7,6 +7,7 @@ ttrs_quicfire is a Python library to easily configure burn models for plots of l
 * [Home](https://github.com/QUIC-Fire-TT/ttrs_quicfire/wiki)
 * [Installation](https://github.com/QUIC-Fire-TT/ttrs_quicfire/wiki/Installation)
 * [ttrs_quicfire Quick Start](https://github.com/QUIC-Fire-TT/ttrs_quicfire/wiki/ttrs_quicfire-Quick-Start)
+    * [Using the Example Project](https://github.com/QUIC-Fire-TT/ttrs_quicfire/wiki/ttrs_quicfire-Quick-Start#Using-the-Example-Project)
     * [Creating a New Project](https://github.com/QUIC-Fire-TT/ttrs_quicfire/wiki/ttrs_quicfire-Quick-Start#Creating-a-New-Project)
     * [Writing Your First Script](https://github.com/QUIC-Fire-TT/ttrs_quicfire/wiki/ttrs_quicfire-Quick-Start#Writing-Your-First-Script)
 * [API Reference](https://github.com/QUIC-Fire-TT/ttrs_quicfire/wiki/API-Reference)
